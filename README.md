@@ -20,7 +20,7 @@ git clone https://github.com/a7garden/bespoke-ui ~/.claude/skills/bespoke-ui
 | - | - |
 | `explore` | 과업을 해부하고 구조가 다른 2~3안을 스케치해 하나를 추천한다 |
 | `build` | 채택한 구조와 시각 방향을 구현한 뒤 렌더와 실제 과업을 확인한다 |
-| `review` | 구조·조작·문구·시각의 실제 문제를 보고 대체안을 낸다 |
+| `review` | 실제 화면에서 과업을 찾고, 관련 진입점별로 조작·복귀를 실행한 뒤 근거와 미확인 경로를 남긴다 |
 
 모드를 생략하면 요청에 따라 탐색은 `explore`, 구현·수정은 `build`, 기존 화면 검토는 `review`로 진행한다.
 
