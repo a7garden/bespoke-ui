@@ -24,6 +24,8 @@ git clone https://github.com/a7garden/bespoke-ui ~/.claude/skills/bespoke-ui
 
 모드를 생략하면 요청에 따라 탐색은 `explore`, 구현·수정은 `build`, 기존 화면 검토는 `review`로 진행한다.
 
+업무 앱의 입력·오류·완료 흐름에는 토스 공개 사례를, 신규 랜딩의 첫 화면에는 Hallmark의 구성 사례를 참고할 수 있다. 외부 스킬을 설치하지 않으며 프로젝트 디자인 시스템을 우선한다.
+
 ## 파일
 
 - `SKILL.md` 스킬 본문
